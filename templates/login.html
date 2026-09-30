@@ -1,0 +1,21 @@
+{% extends "base.html"%}
+{% block content%}
+
+<h1>Welcome to Login Page</h1>
+
+<form method="POST"> 
+    <p>
+        <label>email</label>
+        <input type="text" name="email", placeholder="eg: akos@gmail.com"></input>
+    </p>
+
+    <p>
+        <label>password</label>
+        <input type="password" name="password"></input>
+    </p>
+
+    <button>Sign In</button>
+
+</form>
+
+{% endblock %}
