@@ -33,9 +33,19 @@
 <body>
     <nav>
         <a href="/">Home</a>
-        <a href="/login">Login</a>
-        <a href="/register"> Register</a>
         <a href="/about">About</a>
+
+        {%if session.get("user_id")%}
+         <a href="/dashboard">Dashboard</a>
+         <a href ="/logout">Logout</a>
+         <a href="/create_ticket">Create ticket</a>
+
+        {%else%}
+          <a href="/login">Login</a>
+          <a href="/register"> Register</a>
+        {%endif%}
+        
+       
     </nav>
 
     <div class="container">

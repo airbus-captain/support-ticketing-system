@@ -1,0 +1,28 @@
+{%extends "base.html"%}
+
+{%block content%}
+
+<form method="POST">
+
+    <label for="ticket_title" >Title</label>
+    <input type="text" placeholder = "eg. Connectivity issues"  name="ticket_title"> </br>
+
+    <label for="Description">Description</label>
+    <input type="textarea" placeholder="Describe your issue" name="Description"></input> </br>
+
+    <label for="priority_level">Priority</label>
+    <select name="priority_level" id="priority">
+        <option value="" disabled selected>Select an option</option>
+         <option value="High">High</option>
+         <option value="Moderate">Moderate</option>
+         <option value="Low">Low</option>
+
+    </select>
+
+   
+<button type="submit">Submit</button>
+
+
+</form>
+
+{%endblock%}
